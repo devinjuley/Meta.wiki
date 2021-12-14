@@ -12,7 +12,7 @@
 | birthState | string | |
 | profileImageUrl | string | |
 | backgroundImageUrl | string | |
-| hashedPassword | string | not null |
+| hashedPassword | string.binary | not null |
 | createdAt | timestamp | |
 | updatedAt | timestamp| |
 
