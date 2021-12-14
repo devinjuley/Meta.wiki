@@ -1,3 +1,6 @@
+![Database Schema](https://media.discordapp.net/attachments/920353352490049596/920353636213723197/unknown.png?width=598&height=686)
+
+
 ## Users Table
 | column name | data type | details |
 | ----------- | --------- | ------- |
@@ -5,7 +8,7 @@
 | firstName | string | not null |
 | lastName | string | not null |
 | email | string | not null, unique |
-| work | string | |
+| workplace | string | |
 | city | string | |
 | state | string | |
 | birthCity | string | |
