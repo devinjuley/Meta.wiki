@@ -1,5 +1,5 @@
 ## Login Page
-![GitHub Logo](https://media.discordapp.net/attachments/920173654015344650/920349296434503691/unknown.png?width=892&height=686)
+![GitHub Logo](https://media.discordapp.net/attachments/920173654015344650/920368199596396594/unknown.png?width=894&height=686)
 ## Sign-up Page
 ![GitHub Logo](https://media.discordapp.net/attachments/920173654015344650/920352999161856010/unknown.png?width=894&height=686)
 ## Main Feed Page
