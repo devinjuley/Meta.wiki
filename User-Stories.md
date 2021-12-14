@@ -1,3 +1,34 @@
+# README
+## User Story
+* As a developer, I want to be able to access a README file that will tell me more about the website.
+## Acceptance Criteria
+* A README file can be found at the top of the root directory of the project and in the GitHub Wiki.
+
+# Favicon
+## User Story
+* As a user, I wanted to be able to see an updated favicon image so that I can identify your website in the list of open tabs.
+## Acceptance Criteria
+* Favicon updated to new icon that is based off of the theme or name of the website.
+
+# Deploy
+## User Story
+* As a developer, I want to be able to deploy the app to Heroku to make sure I can consistently make changes to the website if needed.
+## Acceptance Criteria
+* The starter application has been deployed to Heroku.
+
+# About the developer
+## User Story
+* As a developer and/or hiring manager, I want to be able to click links that redirect me to GitHub and LinkedIn to learn more about the developer of the website.
+## Acceptance Criteria
+* Links to the developers GitHub and LinkedIn will be displayed on the main feed page(home page).
+
+# Error Handling
+## User Story
+* As a developer, I want to validate the login and sign-up forms being submitted by users on the website.
+## Acceptance Criteria
+* On the login page(splash page): If the email address or password is incorrect, the login will fail and an error message notifying the user of the failed login will appear.
+* On the sign-up page: If any of the required fields are left blank or if the email address provided already has an account attached to it, the sign-up will fail.  A list of error messages will appear at the top of the form to notify the user of the failed sign-up. The error messages will point out which fields were incorrect.
+
 # Sign up
 ## User Story
 * As an unregistered user, I want to be able to create an account and access the website by clicking the "sign up" link on the splash page.
