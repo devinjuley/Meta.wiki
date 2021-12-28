@@ -73,3 +73,8 @@ Logged in users have access to the navigation bar, which is located at the top o
 ![Navigation Bar](https://i.imgur.com/fDoBNiz.png)
 
 ## Profile Page
+Logged in users can visit their own and other users profile pages.  The profile page includes: an intro section, all of the posts that user has made, a photos section, and a friends section.  If you are on your own profile page, you can also create new posts that will be populated in your Main Feed and on your Profile page.
+![Profile Page](https://i.imgur.com/mMZjVhY.png)
+
+## Friends Page
+Logged in users can click the friends link from the Main Feed page found in the top left-hand menu.  Users can view their friends and all other users on the platform.  On this page they can decide to add them as a friend, view their profile page by clicking on the users picture, or removing them as a friend.
