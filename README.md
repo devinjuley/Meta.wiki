@@ -77,4 +77,5 @@ Logged in users can visit their own and other users profile pages.  The profile 
 ![Profile Page](https://i.imgur.com/mMZjVhY.png)
 
 ## Friends Page
-Logged in users can click the friends link from the Main Feed page found in the top left-hand menu.  Users can view their friends and all other users on the platform.  On this page they can decide to add them as a friend, view their profile page by clicking on the users picture, or removing them as a friend.
+Logged in users can click the friends link from the Main Feed page found in the top left-hand menu.  Users can view their friends, all other users on the platform, and incoming friend requests.  On the "Your Friends" and "People You May Know" tabs, you can view each users profile by clicking "View Profile".  On the "Friend Requests" tab, you can choose to confirm or delete incoming friend requests.
+![Friends Page](https://i.imgur.com/iBbvVTE.png)
